@@ -1,0 +1,7 @@
+# Compiled binaries
+lab[0-9]*
+!lab*.c
+
+# Lab output text files
+copy.txt
+source.txt
